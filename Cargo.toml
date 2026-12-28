@@ -63,7 +63,7 @@ grep-printer = { version = "0.3", optional = true }
 termcolor = { version = "1.4", optional = true }
 
 # Directory walking (Phase 4 tools: ex, makecpp)
-walkdir = { version = "2", optional = true }
+walkdir = { version = "3", optional = true }
 
 # Native cross-platform clipboard (X11 + Wayland + macOS — zero external binary)
 arboard = { version = "3", optional = true }

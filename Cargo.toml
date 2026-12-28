@@ -79,7 +79,7 @@ bzip2 = { version = "0.6", optional = true }
 xz2 = { version = "0.1", optional = true }
 sevenz-rust2 = { version = "0.27", optional = true }
 zeroize = { version = "1.8", features = ["zeroize_derive"], optional = true }
-rpassword = { version = "7.3", optional = true }
+rpassword = { version = "8.0", optional = true }
 rand = { version = "0.10", optional = true }
 rand_chacha = { version = "0.10", optional = true }
 ureq = { version = "3", optional = true }

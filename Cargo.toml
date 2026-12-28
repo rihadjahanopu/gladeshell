@@ -89,7 +89,7 @@ open = { version = "5.3", optional = true }
 rayon = { version = "1.10", optional = true }
 
 # Ultra-fast, low-latency global memory allocator
-mimalloc = { version = "0.1", default-features = false }
+mimalloc = { version = "3.7", default-features = false }
 
 # Windows Native APIs & Console Hooks
 [target.'cfg(target_os = "windows")'.dependencies]
